@@ -1,0 +1,38 @@
+{
+  "id": "./",
+  "name": "Hasana Edu Platform",
+  "short_name": "Hasana Edu",
+  "description": "বিসিএস ও চাকরির প্রস্তুতি, কুইজ, অনুশীলন এবং শিক্ষামূলক লাইব্রেরি",
+  "lang": "bn",
+  "dir": "ltr",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "display_override": [
+    "standalone",
+    "minimal-ui"
+  ],
+  "orientation": "portrait",
+  "background_color": "#123f9b",
+  "theme_color": "#123f9b",
+  "icons": [
+    {
+      "src": "./icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icons/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
