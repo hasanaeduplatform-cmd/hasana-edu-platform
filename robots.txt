@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://hasanaeduplatform-cmd.github.io/hasana-edu-platform/sitemap.xml
